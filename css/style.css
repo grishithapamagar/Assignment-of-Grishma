@@ -31,18 +31,9 @@ body {
     border-bottom: 1px solid #000;
 }
 
-.eyebrow,
 .season-number,
 .season h2 {
     font-family: Arial, Helvetica, sans-serif;
-}
-
-.eyebrow {
-    margin-bottom: 0.65rem;
-    font-size: 0.75rem;
-    font-weight: 700;
-    letter-spacing: 0.16em;
-    text-transform: uppercase;
 }
 
 h1 {
